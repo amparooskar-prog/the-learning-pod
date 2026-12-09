@@ -16,23 +16,36 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 #inquiry{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;max-width:850px}#inquiry label{display:grid;gap:4px}#inquiry input{min-width:0;width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;font:inherit}#inquiry button{justify-self:start}
 .button:not(.outline),.mark{color:#142d3f}.contact .outline:hover{background:#eaf2f8}.nav a[aria-current]{text-decoration:underline;text-decoration-color:#ef8017;text-underline-offset:6px;text-decoration-thickness:3px}
+
+.brand-icon,.arrow-icon,.check-icon{flex:none;vertical-align:middle}
+.textlink .arrow-icon{margin-left:4px}
+.facts .wrap>span{display:flex;align-items:center;justify-content:center;gap:7px}
+.check-icon{color:#087d6d}
+#overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px)}
+#overview .intro{max-width:none;margin:0}
+#overview h2{font-size:clamp(1.9rem,3.2vw,3rem)}
+@media(max-width:640px){
+  #overview{grid-template-columns:1fr}
+  .facts .wrap>span{justify-content:flex-start;text-align:left;line-height:1.35}
+  .check-icon{width:14px;height:14px}
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="top">In-home tutoring in Broward &amp; Miami-Dade � Online sessions available</div>
+<div class="top">In-home tutoring in Broward &amp; Miami-Dade &middot; Online sessions available</div>
 <header><div class="wrap bar">
-<a class="brand" href="../" aria-label="The Learning Pod home"><span class="mark" aria-hidden="true">?</span>The Learning Pod</a>
-<nav class="nav" aria-label="Main navigation"><a href="../">Home</a><a href="../private-tutoring/">Private Tutoring</a><a href="../learning-pod/" aria-current="page">Learning Pod</a><a href="../about-us/">About Us</a><a href="../contact-us/">Contact us</a><a class="button" href="../contact-us/">Free evaluation ↗</a></nav>
+<a class="brand" href="../" aria-label="The Learning Pod home"><span class="mark" aria-hidden="true"><svg class="brand-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6l9-3 9 3-9 3-9-3z M3 11l9 3 9-3 M3 16l9 3 9-3"/></svg></span>The Learning Pod</a>
+<nav class="nav" aria-label="Main navigation"><a href="../">Home</a><a href="../private-tutoring/">Private Tutoring</a><a href="../learning-pod/" aria-current="page">Learning Pod</a><a href="../about-us/">About Us</a><a href="../contact-us/">Contact us</a><a class="button" href="../contact-us/">Free evaluation <svg class="arrow-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18L18 6 M8 6h10v10"/></svg></a></nav>
 </div></header>
 <main id="main"><section class="wrap section" id="learning-pod">
 <div class="intro"><h2>Learning Pod</h2><p>Educator-led groups meet in homes or shared spaces such as a park or learning studio.</p></div>
 <div class="cards">
 <article class="card"><span class="tag">Ages 3–4</span><h3>Preschool Learning Pods</h3><p>Monday–Friday, 9 a.m.–noon, with an option to extend to 2 p.m. Up to three children work with one educator on early literacy, math, STEM, language, and social development through exploration and guided play.</p></article>
 <article class="card"><span class="tag">Kindergarten–Grade 5</span><h3>Elementary School Pods</h3><p>Monday–Friday, 8 a.m.–2 p.m. Up to six students work with one educator. Sessions supplement school lessons with reading, writing, speaking, hands-on science, and support finishing schoolwork.</p></article>
-</div><p style="margin-top:18px"><a class="button" href="mailto:director@thelearningpod.com?subject=Learning%20pod%20tour">Ask about a pod tour ↗</a></p>
+</div><p style="margin-top:18px"><a class="button" href="mailto:director@thelearningpod.com?subject=Learning%20pod%20tour">Ask about a pod tour <svg class="arrow-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18L18 6 M8 6h10v10"/></svg></a></p>
 </section></main>
-<footer><div class="wrap"><a class="brand" href="../"><span class="mark" aria-hidden="true">?</span>The Learning Pod</a><span>12555 Orange Dr, Suite 4180, Davie, FL 33330</span></div></footer>
+<footer><div class="wrap"><a class="brand" href="../"><span class="mark" aria-hidden="true"><svg class="brand-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6l9-3 9 3-9 3-9-3z M3 11l9 3 9-3 M3 16l9 3 9-3"/></svg></span>The Learning Pod</a><span>12555 Orange Dr, Suite 4180, Davie, FL 33330</span></div></footer>
 <script>
 document.getElementById('inquiry')?.addEventListener('submit', event => {
   event.preventDefault();
